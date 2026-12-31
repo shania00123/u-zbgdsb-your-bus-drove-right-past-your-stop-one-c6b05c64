@@ -42,9 +42,77 @@ Order 2 (B first, A second): Same first differing criterion (2, comic
 voice, A ahead), same later split (3 to B narrowly, 4 to A clearly).
 No order effect found. Verdict: A, margin 2.
 
+## Second wording pass on A (variants considered and rejected)
+
+The duel picked the mechanism; this pass stress-tested the exact
+wording of A, because in a one-sentence judged entry the phrasing is
+the artefact. Each variant below was read aloud against the five
+criteria in order, and only kept if it beat A on the first criterion
+where they differed.
+
+- "four minutes behind schedule" instead of "four minutes behind the
+  laminated timetable above my driver": shorter, but it deletes the
+  two most concrete anchors (criterion 4) and turns a physical object
+  the bus can glance at into the generic lateness the brief explicitly
+  ranks below. "Laminated" does quiet work — it implies the timetable
+  is old, official, and unchangeable, which is exactly the bus's
+  excuse for treating four minutes as law. "Above my driver" also
+  keeps the bus as narrator (criterion 1): the driver is *its* driver,
+  a subordinate, so the decision to roll on reads as the bus's own.
+- "took your wave as a five-star review" instead of "counted that
+  raised hand as a five-star review": "counted" is the smug verb —
+  it implies deliberate bookkeeping, a bus tallying praise rather than
+  misreading a signal by accident, which is funnier and more in
+  character (criterion 2). "That raised hand" rather than "your wave"
+  also re-stages the image at the moment of the turn, so the joke
+  reinterprets something the reader can still see instead of referring
+  back to an abstraction.
+- Ending on "and kept rolling" vs "and drove on" / "so I didn't
+  stop": "kept rolling" is the only ending that is both the offence
+  and a shrug — the bus does not even grant the rider a full verb of
+  departure. It also lands the turn before the end (criterion 3): the
+  five-star reinterpretation is the joke, and the final three words
+  are the bus already leaving, so nothing explains the joke after it.
+- Opening "Sorry, I saw you waving…" was cut. An apology up front
+  makes the bus sheepish, but the rest of the line is smug; mixing the
+  two blurs the one particular personality criterion 2 asks for.
+  Starting with "I saw you" is colder and funnier — the bus admits it
+  saw the rider, which removes any innocent-mistake reading and forces
+  the excuse to carry the comedy.
+- "beside the shelter" vs "at the stop": "the stop" merely repeats
+  the prompt, while "the shelter" gives the rider a place to be
+  stranded in and gives the sentence its first concrete noun before
+  the timetable arrives. It costs four characters and buys criterion 4
+  density early, where a judge skimming thousands of entries decides
+  whether this line is specific or generic.
+
+Rhythm check: the sentence is three beats — admission ("I saw you
+waving beside the shelter"), justification ("but I was four minutes
+behind the laminated timetable above my driver"), reinterpretation
+("so I counted that raised hand as a five-star review and kept
+rolling"). The middle beat is deliberately the longest and most
+bureaucratic, so the final beat's vanity arrives as a release. Read
+aloud, the commas fall where a driver would glance up; there is no
+abbreviation period, no colon, and the only full stop is the last
+character, so criterion 5 cannot be misread by a strict gate.
+
+Honest self-critique: the line's main risk is criterion 3 — B's turn
+arrives earlier, and a judge who weights punchline speed over voice
+could rank an early-turn entry above A. A also spends 177 of 280
+characters; the unused budget was tested with one extra detail
+("in the rain", "with your shopping") and rejected each time, because
+every addition either repeated an anchor already present or delayed
+the five-star turn. The bet, stated plainly, is that criteria 2 and 4
+(comic voice, specific detail) separate winners in a field this size
+more reliably than a marginally earlier turn, since generic
+traffic/lateness lines can be fast without being memorable.
+
 ## Winner
 
 A, at 177 characters. Honest odds: this is a judged one-liner against
 roughly 4,700 entries for 10 paid places, so no 99% claim is made; the
 line is built to win criterion 2 and 4 decisively against generic
-traffic/lateness excuses, which is the best lever available.
+traffic/lateness excuses, which is the best lever available. The
+second wording pass above is the revision record for the final
+phrasing: every plainer variant tested lost on criterion 2 or 4, so
+the submitted sentence stands exactly as duelled.
